@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T07:26:22+00:00",
+  "generated": "2026-12-04T14:54:09+00:00",
   "matrix": {
     "AmazonGameLiftStreams": [
       "ap-northeast-1",
@@ -12851,6 +12851,7 @@
     "Oracle Database@AWS",
     "Route 53 Resolver Endpoints",
     "Route53 EC2 DNS",
-    "Security Hub"
+    "Security Hub",
+    "Web Answer on Amazon Bedrock AgentCore"
   ]
 }
