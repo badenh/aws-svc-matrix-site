@@ -1,10 +1,15 @@
 {
-  "generated": "2026-12-06T15:42:01+00:00",
+  "generated": "2026-12-07T19:39:19+00:00",
   "matrix": {
     "AmazonGameLiftStreams": [
       "ap-northeast-1",
       "eu-central-1",
       "us-east-2",
+      "us-west-2"
+    ],
+    "abuse-signal": [
+      "eu-west-2",
+      "us-east-1",
       "us-west-2"
     ],
     "accessanalyzer": [
@@ -274,6 +279,17 @@
       "us-east-1",
       "us-east-2",
       "us-west-1",
+      "us-west-2"
+    ],
+    "amplifygen3": [
+      "ap-northeast-1",
+      "ap-south-1",
+      "ap-southeast-2",
+      "eu-north-1",
+      "eu-west-1",
+      "eu-west-2",
+      "us-east-1",
+      "us-east-2",
       "us-west-2"
     ],
     "amplifyuibuilder": [
@@ -575,6 +591,9 @@
       "us-west-1",
       "us-west-2"
     ],
+    "appmonetization": [
+      "us-east-2"
+    ],
     "apprunner": [
       "ap-northeast-1",
       "ap-south-1",
@@ -749,6 +768,13 @@
       "us-east-1",
       "us-east-2",
       "us-west-1",
+      "us-west-2"
+    ],
+    "assurance": [
+      "ap-northeast-1",
+      "ap-southeast-2",
+      "eu-west-1",
+      "us-east-1",
       "us-west-2"
     ],
     "athena": [
@@ -1425,6 +1451,25 @@
       "eu-west-2",
       "eu-west-3",
       "me-south-1",
+      "sa-east-1",
+      "us-east-1",
+      "us-east-2",
+      "us-west-1",
+      "us-west-2"
+    ],
+    "cloudextensions": [
+      "ap-northeast-1",
+      "ap-northeast-2",
+      "ap-northeast-3",
+      "ap-south-1",
+      "ap-southeast-1",
+      "ap-southeast-2",
+      "ca-central-1",
+      "eu-central-1",
+      "eu-north-1",
+      "eu-west-1",
+      "eu-west-2",
+      "eu-west-3",
       "sa-east-1",
       "us-east-1",
       "us-east-2",
@@ -6053,6 +6098,12 @@
       "us-east-2",
       "us-west-2"
     ],
+    "opensearchmemory": [
+      "ap-northeast-1",
+      "eu-central-1",
+      "us-east-1",
+      "us-west-2"
+    ],
     "opensearchserverless": [
       "af-south-1",
       "ap-east-1",
@@ -10531,6 +10582,14 @@
     {
       "category": "Analytics",
       "category_source": "matched",
+      "launch_date": null,
+      "name": "Amazon OpenSearch Memory",
+      "slug": "opensearchmemory",
+      "url": null
+    },
+    {
+      "category": "Analytics",
+      "category_source": "matched",
       "launch_date": "2022-11-29",
       "name": "Amazon OpenSearch Serverless",
       "slug": "opensearchserverless",
@@ -10945,6 +11004,14 @@
       "url": null
     },
     {
+      "category": "Unknown",
+      "category_source": null,
+      "launch_date": null,
+      "name": "AWS Abuse Signal API",
+      "slug": "abuse-signal",
+      "url": null
+    },
+    {
       "category": "Management & Governance",
       "category_source": "override",
       "launch_date": null,
@@ -10977,11 +11044,27 @@
       "url": null
     },
     {
+      "category": "Front-End Web & Mobile",
+      "category_source": "inherited:amplify",
+      "launch_date": null,
+      "name": "AWS Amplify Gen 3",
+      "slug": "amplifygen3",
+      "url": null
+    },
+    {
       "category": "Networking & Content Delivery",
       "category_source": "matched",
       "launch_date": "2019-03-27",
       "name": "AWS App Mesh",
       "slug": "appmesh",
+      "url": null
+    },
+    {
+      "category": "Unknown",
+      "category_source": null,
+      "launch_date": null,
+      "name": "AWS App Monetization",
+      "slug": "appmonetization",
       "url": null
     },
     {
@@ -11038,6 +11121,14 @@
       "launch_date": "2016-11-30",
       "name": "AWS Artifact",
       "slug": "artifact",
+      "url": null
+    },
+    {
+      "category": "Unknown",
+      "category_source": null,
+      "launch_date": null,
+      "name": "AWS Assurance",
+      "slug": "assurance",
       "url": null
     },
     {
@@ -11174,6 +11265,14 @@
       "launch_date": "2021-09-30",
       "name": "AWS Cloud Control API",
       "slug": "cloudcontrolapi",
+      "url": null
+    },
+    {
+      "category": "Unknown",
+      "category_source": null,
+      "launch_date": null,
+      "name": "AWS Cloud Extensions",
+      "slug": "cloudextensions",
       "url": null
     },
     {

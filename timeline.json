@@ -1974,8 +1974,242 @@
       "date": "2026-11-27",
       "region": "us-east-2",
       "service": "aws-devops-agent"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-northeast-1",
+      "service": "amplifygen3"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-south-1",
+      "service": "amplifygen3"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-southeast-2",
+      "service": "amplifygen3"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "eu-north-1",
+      "service": "amplifygen3"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "eu-west-1",
+      "service": "amplifygen3"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "eu-west-2",
+      "service": "amplifygen3"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-east-1",
+      "service": "amplifygen3"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-east-2",
+      "service": "amplifygen3"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-west-2",
+      "service": "amplifygen3"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-northeast-1",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-northeast-2",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-northeast-3",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-south-1",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-southeast-1",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-southeast-2",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ca-central-1",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "eu-central-1",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "eu-north-1",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "eu-west-1",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "eu-west-2",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "eu-west-3",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "sa-east-1",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-east-1",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-east-2",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-west-1",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-west-2",
+      "service": "cloudextensions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-east-2",
+      "service": "appmonetization"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "eu-west-2",
+      "service": "abuse-signal"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-east-1",
+      "service": "abuse-signal"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-west-2",
+      "service": "abuse-signal"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-northeast-1",
+      "service": "opensearchmemory"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "eu-central-1",
+      "service": "opensearchmemory"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-east-1",
+      "service": "opensearchmemory"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-west-2",
+      "service": "opensearchmemory"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-northeast-1",
+      "service": "assurance"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "ap-southeast-2",
+      "service": "assurance"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "eu-west-1",
+      "service": "assurance"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-east-1",
+      "service": "assurance"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-07",
+      "region": "us-west-2",
+      "service": "assurance"
     }
   ],
-  "generated": "2026-12-06T15:42:01+00:00",
-  "latest_date": "2026-12-06"
+  "generated": "2026-12-07T19:39:19+00:00",
+  "latest_date": "2026-12-07"
 }
