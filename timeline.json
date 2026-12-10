@@ -2208,8 +2208,560 @@
       "date": "2026-12-07",
       "region": "us-west-2",
       "service": "assurance"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "route53-application-recovery-controller"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "uxc"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "emr"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "cloudformation"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "rds"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "service-quotas"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "es"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "signin"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "events"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "accessanalyzer"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "cloudtrail"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "eventbridge"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "efs"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "lambda"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "ap-northeast-1",
+      "service": "wellarchitectedagent"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "eu-north-1",
+      "service": "wellarchitectedagent"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "pi"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "datasync"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "appconfig"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "elasticache"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "artifact"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "organizations"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "route53resolver"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "cloudwatch"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "ecr"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "aurora"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "resource-explorer-2"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "xray"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "supportauthz"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "ebs"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "synthetics"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "batch"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "sns"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "dms"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "cloudcontrolapi"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "ssm"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "redshift-serverless"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "privatelink"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "redshift-data"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "scheduler"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "marketplace"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "storagegateway"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "secretsmanager"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "vpn"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "stepfunctions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "rbin"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "transitgateway"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "savingsplans"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "directconnect"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "acm"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "route53profiles"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "resourcegroupstaggingapi"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "sts"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "eks-auth"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "dlm"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "ec2"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "support"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "ram"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "apigateway"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "ecs"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "vpc"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "kinesis"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "logs"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "swf"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "s3"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "autoscaling"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "arc-zonal-shift"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "resource-groups"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "config"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "acm-pca"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "eks"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "iam"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "sqs"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "cloudfront"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "awshealthdashboard"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "redshift"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "route53"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "oam"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "elb"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "dynamodb"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "account"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "servicediscovery"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "imagebuilder"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "kms"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "identitystore"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "codedeploy"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "dynamodbstreams"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "fargate"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "backup"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "ap-southeast-6",
+      "service": "license-manager-user-subscriptions"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "trustedadvisor"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-10",
+      "region": "sa-west-1",
+      "service": "appconfigdata"
     }
   ],
-  "generated": "2026-12-09T21:04:46+00:00",
-  "latest_date": "2026-12-09"
+  "generated": "2026-12-10T22:48:59+00:00",
+  "latest_date": "2026-12-10"
 }
