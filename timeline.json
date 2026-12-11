@@ -2760,8 +2760,26 @@
       "date": "2026-12-10",
       "region": "sa-west-1",
       "service": "appconfigdata"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-11",
+      "region": "sa-west-1",
+      "service": "networkmanager"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-11",
+      "region": "sa-west-1",
+      "service": "globalaccelerator"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-11",
+      "region": "sa-west-1",
+      "service": "drs"
     }
   ],
-  "generated": "2026-12-10T22:48:59+00:00",
-  "latest_date": "2026-12-10"
+  "generated": "2026-12-11T23:34:20+00:00",
+  "latest_date": "2026-12-11"
 }
