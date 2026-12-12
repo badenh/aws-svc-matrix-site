@@ -1,31 +1,13 @@
 {
   "added_regions": [],
   "added_services": [],
-  "cell_added": [
-    {
-      "region": "sa-west-1",
-      "service": "networkmanager"
-    },
-    {
-      "region": "sa-west-1",
-      "service": "globalaccelerator"
-    },
-    {
-      "region": "sa-west-1",
-      "service": "drs"
-    }
-  ],
+  "cell_added": [],
   "cell_removed": [],
-  "new_generated": "2026-12-11T23:34:20+00:00",
-  "new_snapshot": "2026-12-11.json",
-  "old_generated": "2026-12-10T22:48:59+00:00",
-  "prior_snapshot": "2026-12-10.json",
-  "region_rollup": {
-    "sa-west-1": {
-      "added": 3,
-      "removed": 0
-    }
-  },
+  "new_generated": "2026-12-12T22:15:02+00:00",
+  "new_snapshot": "2026-12-12.json",
+  "old_generated": "2026-12-11T23:34:20+00:00",
+  "prior_snapshot": "2026-12-11.json",
+  "region_rollup": {},
   "removed_regions": [],
   "removed_services": []
 }
