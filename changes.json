@@ -1,13 +1,23 @@
 {
   "added_regions": [],
   "added_services": [],
-  "cell_added": [],
+  "cell_added": [
+    {
+      "region": "sa-west-1",
+      "service": "sso-oidc"
+    }
+  ],
   "cell_removed": [],
-  "new_generated": "2026-12-13T21:41:12+00:00",
-  "new_snapshot": "2026-12-13.json",
-  "old_generated": "2026-12-12T22:15:02+00:00",
-  "prior_snapshot": "2026-12-12.json",
-  "region_rollup": {},
+  "new_generated": "2026-12-15T01:49:28+00:00",
+  "new_snapshot": "2026-12-15.json",
+  "old_generated": "2026-12-13T21:41:12+00:00",
+  "prior_snapshot": "2026-12-13.json",
+  "region_rollup": {
+    "sa-west-1": {
+      "added": 1,
+      "removed": 0
+    }
+  },
   "removed_regions": [],
   "removed_services": []
 }

@@ -2778,8 +2778,14 @@
       "date": "2026-12-11",
       "region": "sa-west-1",
       "service": "drs"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-15",
+      "region": "sa-west-1",
+      "service": "sso-oidc"
     }
   ],
-  "generated": "2026-12-13T21:41:12+00:00",
-  "latest_date": "2026-12-13"
+  "generated": "2026-12-15T01:49:28+00:00",
+  "latest_date": "2026-12-15"
 }
