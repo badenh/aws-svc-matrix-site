@@ -2784,8 +2784,26 @@
       "date": "2026-12-15",
       "region": "sa-west-1",
       "service": "sso-oidc"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-17",
+      "region": "us-east-1",
+      "service": "startups"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-17",
+      "region": "ap-southeast-6",
+      "service": "payment-cryptography"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-17",
+      "region": "sa-west-1",
+      "service": "identity-center"
     }
   ],
-  "generated": "2026-12-16T17:16:51+00:00",
-  "latest_date": "2026-12-16"
+  "generated": "2026-12-17T13:09:53+00:00",
+  "latest_date": "2026-12-17"
 }

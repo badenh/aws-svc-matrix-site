@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T17:16:51+00:00",
+  "generated": "2026-12-17T13:09:53+00:00",
   "matrix": {
     "AmazonGameLiftStreams": [
       "ap-northeast-1",
@@ -4173,6 +4173,7 @@
       "me-south-1",
       "mx-central-1",
       "sa-east-1",
+      "sa-west-1",
       "us-east-1",
       "us-east-2",
       "us-west-1",
@@ -6306,6 +6307,7 @@
       "ap-south-2",
       "ap-southeast-1",
       "ap-southeast-2",
+      "ap-southeast-6",
       "ca-central-1",
       "eu-central-1",
       "eu-west-1",
@@ -8492,6 +8494,9 @@
       "us-east-2",
       "us-west-1",
       "us-west-2"
+    ],
+    "startups": [
+      "us-east-1"
     ],
     "stepfunctions": [
       "af-south-1",
@@ -12425,6 +12430,14 @@
       "launch_date": null,
       "name": "AWS Snowcone",
       "slug": "snowcone",
+      "url": null
+    },
+    {
+      "category": "Unknown",
+      "category_source": null,
+      "launch_date": null,
+      "name": "AWS Startups",
+      "slug": "startups",
       "url": null
     },
     {
