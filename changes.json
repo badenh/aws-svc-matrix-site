@@ -1,41 +1,13 @@
 {
   "added_regions": [],
-  "added_services": [
-    "startups"
-  ],
-  "cell_added": [
-    {
-      "region": "us-east-1",
-      "service": "startups"
-    },
-    {
-      "region": "ap-southeast-6",
-      "service": "payment-cryptography"
-    },
-    {
-      "region": "sa-west-1",
-      "service": "identity-center"
-    }
-  ],
+  "added_services": [],
+  "cell_added": [],
   "cell_removed": [],
-  "new_generated": "2026-12-17T13:09:53+00:00",
-  "new_snapshot": "2026-12-17.json",
-  "old_generated": "2026-12-16T17:16:51+00:00",
-  "prior_snapshot": "2026-12-16.json",
-  "region_rollup": {
-    "ap-southeast-6": {
-      "added": 1,
-      "removed": 0
-    },
-    "sa-west-1": {
-      "added": 1,
-      "removed": 0
-    },
-    "us-east-1": {
-      "added": 1,
-      "removed": 0
-    }
-  },
+  "new_generated": "2026-12-18T12:50:11+00:00",
+  "new_snapshot": "2026-12-18.json",
+  "old_generated": "2026-12-17T13:09:53+00:00",
+  "prior_snapshot": "2026-12-17.json",
+  "region_rollup": {},
   "removed_regions": [],
   "removed_services": []
 }
