@@ -2802,8 +2802,26 @@
       "date": "2026-12-17",
       "region": "sa-west-1",
       "service": "identity-center"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-19",
+      "region": "eu-west-2",
+      "service": "eventbridgev2"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-19",
+      "region": "ap-south-2",
+      "service": "account-access"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-19",
+      "region": "ap-southeast-4",
+      "service": "account-access"
     }
   ],
-  "generated": "2026-12-18T12:50:11+00:00",
-  "latest_date": "2026-12-18"
+  "generated": "2026-12-19T12:13:04+00:00",
+  "latest_date": "2026-12-19"
 }
