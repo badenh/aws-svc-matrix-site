@@ -1,13 +1,23 @@
 {
   "added_regions": [],
   "added_services": [],
-  "cell_added": [],
+  "cell_added": [
+    {
+      "region": "af-south-1",
+      "service": "account-access"
+    }
+  ],
   "cell_removed": [],
-  "new_generated": "2026-12-28T16:43:46+00:00",
-  "new_snapshot": "2026-12-28.json",
-  "old_generated": "2026-12-27T13:22:01+00:00",
-  "prior_snapshot": "2026-12-27.json",
-  "region_rollup": {},
+  "new_generated": "2026-12-29T15:03:42+00:00",
+  "new_snapshot": "2026-12-29.json",
+  "old_generated": "2026-12-28T16:43:46+00:00",
+  "prior_snapshot": "2026-12-28.json",
+  "region_rollup": {
+    "af-south-1": {
+      "added": 1,
+      "removed": 0
+    }
+  },
   "removed_regions": [],
   "removed_services": []
 }

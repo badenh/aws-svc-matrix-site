@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T16:43:46+00:00",
+  "generated": "2026-12-29T15:03:42+00:00",
   "matrix": {
     "AmazonGameLiftStreams": [
       "ap-northeast-1",
@@ -87,6 +87,7 @@
       "us-west-2"
     ],
     "account-access": [
+      "af-south-1",
       "ap-south-2",
       "ap-southeast-1",
       "ap-southeast-4",

@@ -3048,8 +3048,14 @@
       "date": "2026-12-23",
       "region": "mx-central-1",
       "service": "ssm-quicksetup"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-29",
+      "region": "af-south-1",
+      "service": "account-access"
     }
   ],
-  "generated": "2026-12-28T16:43:46+00:00",
-  "latest_date": "2026-12-28"
+  "generated": "2026-12-29T15:03:42+00:00",
+  "latest_date": "2026-12-29"
 }
