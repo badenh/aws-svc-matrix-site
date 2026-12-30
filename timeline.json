@@ -3054,8 +3054,14 @@
       "date": "2026-12-29",
       "region": "af-south-1",
       "service": "account-access"
+    },
+    {
+      "action": "add",
+      "date": "2026-12-30",
+      "region": "eu-south-2",
+      "service": "s3outposts"
     }
   ],
-  "generated": "2026-12-29T15:03:42+00:00",
-  "latest_date": "2026-12-29"
+  "generated": "2026-12-30T14:22:54+00:00",
+  "latest_date": "2026-12-30"
 }

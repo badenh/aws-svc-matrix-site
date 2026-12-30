@@ -3,17 +3,17 @@
   "added_services": [],
   "cell_added": [
     {
-      "region": "af-south-1",
-      "service": "account-access"
+      "region": "eu-south-2",
+      "service": "s3outposts"
     }
   ],
   "cell_removed": [],
-  "new_generated": "2026-12-29T15:03:42+00:00",
-  "new_snapshot": "2026-12-29.json",
-  "old_generated": "2026-12-28T16:43:46+00:00",
-  "prior_snapshot": "2026-12-28.json",
+  "new_generated": "2026-12-30T14:22:54+00:00",
+  "new_snapshot": "2026-12-30.json",
+  "old_generated": "2026-12-29T15:03:42+00:00",
+  "prior_snapshot": "2026-12-29.json",
   "region_rollup": {
-    "af-south-1": {
+    "eu-south-2": {
       "added": 1,
       "removed": 0
     }
