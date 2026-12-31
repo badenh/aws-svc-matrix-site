@@ -1,23 +1,13 @@
 {
   "added_regions": [],
   "added_services": [],
-  "cell_added": [
-    {
-      "region": "eu-south-2",
-      "service": "s3outposts"
-    }
-  ],
+  "cell_added": [],
   "cell_removed": [],
-  "new_generated": "2026-12-30T14:22:54+00:00",
-  "new_snapshot": "2026-12-30.json",
-  "old_generated": "2026-12-29T15:03:42+00:00",
-  "prior_snapshot": "2026-12-29.json",
-  "region_rollup": {
-    "eu-south-2": {
-      "added": 1,
-      "removed": 0
-    }
-  },
+  "new_generated": "2026-12-31T14:35:27+00:00",
+  "new_snapshot": "2026-12-31.json",
+  "old_generated": "2026-12-30T14:22:54+00:00",
+  "prior_snapshot": "2026-12-30.json",
+  "region_rollup": {},
   "removed_regions": [],
   "removed_services": []
 }
